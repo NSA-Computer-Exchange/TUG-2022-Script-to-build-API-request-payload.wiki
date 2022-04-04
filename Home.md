@@ -24,4 +24,28 @@ It is valid for:
 * /items/search/item/resource/{conversion}
 * /items/search/item/resource/{conversion}/stream
 
-Depending on the document type 
+You will also want to change the following values so that your payload is valid when requesting a document from IDM.
+
+This is the document type in IDM
+
+`* entity = "Purchase_Order" `         
+
+This is the attribute name
+
+`* keyattr = "Order_Number" `          
+
+This is the comparison operator
+
+`* operator = "="  `                   
+
+This variable sets the textSearch value to True or False
+
+`* textSearch = False   `              
+
+ You can create another function in the DataInput class or reuse the existing function and change the search node
+
+`* keyvalue = inputdata.getPO() `      
+
+Optional
+
+`* logicalType = "" `                  
