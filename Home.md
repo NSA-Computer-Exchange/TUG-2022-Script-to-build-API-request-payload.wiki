@@ -10,8 +10,18 @@ Feel free to use and modify the script to suit your needs.
 1. If you don't already have Python installed, you will need to download and install python from [Python.org](https://www.python.org/downloads/) 
 2. You can use the attached **Sync.PurchaseOrder.xml** to test it out.
 3. If you choose to use a different BOD, you will want to:
-    a. Download a new BOD to the same directory as the script
-    b. Change the following in the script to reflect the name of the new file: `def getPO():
-        with open("Sync.PurchaseOrder.xml") as INPUT:`
-    c: Update
+*     Download a new BOD to the same directory as the script
+*     Change the following line in the script to reflect the name of the new file: `def getPO(): with open("Sync.PurchaseOrder.xml") as INPUT:`
+*     Update the poNo variable to search the correct path in the new BOD
 
+The request payload that is generated can be used for an IDM "Items" POST request.
+
+It is valid for:
+* /items/count
+* /items/search
+* /items/search/item/resource
+* /items/search/item/resource/stream
+* /items/search/item/resource/{conversion}
+* /items/search/item/resource/{conversion}/stream
+
+Depending on the document type 
