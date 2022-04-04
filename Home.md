@@ -1,9 +1,11 @@
 Welcome to the NSA Professional Services GitHub repository.
 This script is a sample script that reads a Sync.PurchaseOrder BOD and creates an IDM search item API request in json format.
 
-Also included is an ION Script that you can import into your own ION desk scripting application.
+## Feel free to use and modify the script to suit your needs
+***
 
-Feel free to use and modify the script to suit your needs.
+
+Also included is an ION Script that you can import into your own ION desk scripting application.
 
 ## Instructions to use the script - [createRequest.py](https://github.com/NSA-Computer-Exchange/TUG-2022-Script-to-build-API-request-payload/blob/main/createRequest.py):
 
@@ -49,3 +51,9 @@ This variable sets the textSearch value to True or False
 Optional
 
 `* logicalType = "" `                  
+
+After you are done editing the script you can run it as usual to get the json output payload:
+
+![image](https://user-images.githubusercontent.com/15594519/161635696-da937c17-5db8-4fef-9b2d-855af260b5f1.png)
+
+Feel free to try it out, change it suit your needs or add it to a project of your own.
