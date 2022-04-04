@@ -5,7 +5,7 @@ Also included is an ION Script that you can import into your own ION desk script
 
 Feel free to use and modify the script to suit your needs.
 
-## Instructions to use the script called :
+## Instructions to use the script - [createRequest.py](https://github.com/NSA-Computer-Exchange/TUG-2022-Script-to-build-API-request-payload/blob/main/createRequest.py):
 
 1. If you don't already have Python installed, you will need to download and install python from [Python.org](https://www.python.org/downloads/) 
 2. 
